@@ -1,7 +1,9 @@
 ## Technical Requirements
 
-- **Node.js:** v18.0.0 or higher
 - *WA Business Account for WA API** (free/paid)
+- Phone Number without WhatsApp in use
+
+- **Node.js:** v18.0.0 or higher
 - **npm:** v6.0.0 or higher
 
 - **pm2:** Optional but recommended. (JS manager)
